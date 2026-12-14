@@ -24,7 +24,7 @@
             students sitting Core 2 look for their exam by name.
      net    Network+ N10-009, objective 1.4
      sec    Security+ SY0-701 — the secure-protocol and authentication set
-     cysa   CySA+ CS0-003 — what turns up in logs and alerts
+     cysa   CySA+ CS0-004 — what turns up in logs and alerts
 
    `overall` is not a tag. It is COMPUTED as the intersection of the four
    exams that genuinely test ports — the ports on every one of those
@@ -154,7 +154,7 @@ const EXAMS = [
     blurb: "Objective 1.4 — everything Core 1 asks for, plus voice, databases, and the encrypted mail and directory variants." },
   { key: "sec",     label: "Security+ (SY0-701)",
     blurb: "The secure replacement for everything, plus the authentication and VPN ports: RADIUS, TACACS+, Kerberos, IKE." },
-  { key: "cysa",    label: "CySA+ (CS0-003)",
+  { key: "cysa",    label: "CySA+ (CS0-004)",
     blurb: "What turns up in a log or an alert — databases, remote management, proxies, and the ports that mean somebody is already inside." },
   { key: "all",     label: "Everything — all exams combined",
     blurb: "Every port on this site, whichever exam tests it. Use it for a final sweep, not for a first pass." }

@@ -17,7 +17,7 @@ draws on. The choice is remembered the next time you visit.
 | **A+ Core 2 (220-1202)** | 8 | Core 2 has no ports objective of its own. This is the set its topics lean on — RDP, SSH, SMB and so on — marked as supporting rather than tested. |
 | **Network+ (N10-009)** | 33 | Objective 1.4, the broadest list of the five. |
 | **Security+ (SY0-701)** | 30 | The secure/insecure pairings and the services attacks land on. |
-| **CySA+ (CS0-003)** | 29 | The ports that show up in log review and traffic analysis. |
+| **CySA+ (CS0-004)** | 29 | The ports that show up in log review and traffic analysis. |
 | **Every port here** | 47 | The full reference list, for a comprehensive review pass. |
 
 **Overall is an intersection, not a top-11 list.** It is computed from the tags
@@ -65,7 +65,7 @@ port list.
 ## A note on the port lists
 
 The per-exam tags were assembled from the published objectives for 220-1201,
-220-1202, N10-009, SY0-701 and CS0-003. Check them against your own copy of the
+220-1202, N10-009, SY0-701 and CS0-004. Check them against your own copy of the
 objectives before relying on them in class — objectives are revised, and the
 tagging reflects a reading of them rather than an official mapping.
 

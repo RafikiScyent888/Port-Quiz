@@ -1,0 +1,6 @@
+index.html
+quiz.html
+match.html
+memory.html
+blitz.html
+secure.html

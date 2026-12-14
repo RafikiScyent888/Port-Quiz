@@ -14,7 +14,7 @@
     --blue4:#2f6fb0;
     --accent:#5aa9e6;
     --text:#eaf2fb;
-    --muted:#b3c7df;
+    --muted:#e3ebf5;
     --line:rgba(255,255,255,0.12);
   }
   *{box-sizing:border-box}
@@ -85,10 +85,10 @@
   .tile.blue{--tile-a:#0f396e;--tile-b:#0c3975}
   .tile.green{--tile-a:#0d422e;--tile-b:#0b422d}
   .tile.purple{--tile-a:#482289;--tile-b:#3f1a7a}
-  footer{
+  .site-note{
     text-align:center;margin-top:44px;color:var(--muted);font-size:12.5px;line-height:1.7;
   }
-  footer a{color:var(--accent)}
+  .site-note a{color:var(--accent)}
   /* THE EXAM PICKER. It sits above the games rather than beside them,
      because it changes what every one of them contains — a control that
      quietly rewrites five games should not look like a footnote. */
@@ -132,6 +132,12 @@
     .tile .icon{font-size:28px}
     .tile h2{font-size:18px}
   }
+</style>
+<style id="cwp-footer-style">
+/* the Cyber Warrior Program footer: its own navy band (white lettering 15:1) so it reads the same on light and dark pages */
+#cwp-footer{box-sizing:border-box;display:block;width:100%;flex:0 0 auto;grid-column:1/-1;align-self:stretch;margin:24px 0 0;padding:14px 16px;background:#0b1f3a;border-top:3px solid #5b4bb7;color:#f1f5f9;font:14px/1.55 Arial,"Segoe UI",sans-serif;text-align:center;letter-spacing:normal;word-spacing:normal;text-transform:none;position:relative;z-index:1}
+#cwp-footer p{margin:0 auto;max-width:760px;padding:0;color:#f1f5f9;font:inherit;text-align:center;letter-spacing:normal;text-transform:none}
+@media print{#cwp-footer{background:#fff;color:#111;border-top-color:#111}#cwp-footer p{color:#111}}
 </style>
 </head>
 <body>
@@ -197,10 +203,10 @@
     own, so its list is the ports its topics lean on, marked as supporting rather than tested.
   </div>
 
-  <footer>
-    Cyber Warrior Program study tools &middot; built for CompTIA A+ Core 1 (220-1201) port &amp; protocol review.<br />
-    For educational purposes only &mdash; not affiliated with or endorsed by CompTIA.
-  </footer>
+  <div class="site-note">
+    Cyber Warrior Program study tools &middot; port &amp; protocol review for CompTIA A+, Network+, Security+ and CySA+.
+  </div>
+  <footer id="cwp-footer"><p>Cyber Warrior Program &mdash; built by an instructor, for students, to make certification study more interactive. For educational purposes only. Not affiliated with, endorsed by, or sponsored by CompTIA&reg;. All trademarks belong to their respective owners.</p></footer>
 </div>
 
 <script src="data.js"></script>
